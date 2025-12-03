@@ -45,30 +45,52 @@ public class Employee {
         System.out.println(vorname + " " + name + " (" + abteilung + "), Gehalt: " + gehalt);
     }
 
-    public String getName () {
+
+
+    // name
+    public String getName() {
         return name;
     }
+
     public void setName(String name) {
         this.name = name;
     }
-    public int getAlter () {
+
+    //  alter
+    public int getAlter() {
         return alter;
     }
-        public void setAlter(int Alter) {
-            this.alter = Alter;
-        }
-        public double getGewicht () {
-        return gewicht;
-            {
-        public void setGewicht(double Gewicht) {
-            this.gewicht = Gewicht;
-        }
-        public double getGehalt () {
+
+    public void setAlter(int alter) {
+        this.alter = alter;
+    }
+
+    // geschlecht
+    public char getGeschlecht() {
+        return geschlecht;
+    }
+
+    public void setGeschlecht(char geschlecht) {
+        this.geschlecht = geschlecht;
+    }
+
+    //  gehalt
+    public double getGehalt() {
         return gehalt;
-           {
-         public double setGehalt(double Gehalt) {
-         this.gehalt = Gehalt;
-           }
+    }
+
+    public void setGehalt(double gehalt) {
+        this.gehalt = gehalt;
+    }
+
+    // gewicht
+    public double getGewicht() {
+        return gewicht;
+    }
+
+    public void setGewicht(double gewicht) {
+        this.gewicht = gewicht;
+    }
 }
 
 
