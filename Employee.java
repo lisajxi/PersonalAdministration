@@ -44,6 +44,31 @@ public class Employee {
     public void printInfo() {
         System.out.println(vorname + " " + name + " (" + abteilung + "), Gehalt: " + gehalt);
     }
+
+    public String getName () {
+        return name;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
+    public int getAlter () {
+        return alter;
+    }
+        public void setAlter(int Alter) {
+            this.alter = Alter;
+        }
+        public double getGewicht () {
+        return gewicht;
+            {
+        public void setGewicht(double Gewicht) {
+            this.gewicht = Gewicht;
+        }
+        public double getGehalt () {
+        return gehalt;
+           {
+         public double setGehalt(double Gehalt) {
+         this.gehalt = Gehalt;
+           }
 }
 
 
